@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="elementalpowers"
+version="1.0.0"
+displayName="Elemental Powers"
+description='''
+A small elemental abilities mod for Minecraft 1.16.5 Forge.
+'''
+
+[[dependencies.elementalpowers]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36.2.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.elementalpowers]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5]"
+    ordering="NONE"
+    side="BOTH"
